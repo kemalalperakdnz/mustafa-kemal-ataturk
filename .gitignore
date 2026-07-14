@@ -1,0 +1,33 @@
+# images/ klasoru GitHub'a yuklenir — bilerek ignore edilmiyor
+# Goruntuler Git LFS ile takip edilir (.gitattributes)
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+.env.local
+js/maps-config.local.js
+
+# Yardimci script (zorunlu degil)
+github-yukle.bat
